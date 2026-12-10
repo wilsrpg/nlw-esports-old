@@ -5,7 +5,7 @@
   "main": "src/servidor.ts",
   "scripts": {
     "build": "tsc",
-    "dev": "tsx watch src/servidor.ts",
+    "dev": "tsx watch --env-file=.env src/servidor.ts",
     "start": "node build/servidor.js"
   },
   "keywords": [],
